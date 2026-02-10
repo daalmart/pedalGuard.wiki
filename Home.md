@@ -6,4 +6,5 @@ Here you can find the PedalGaurd documentation in Spanish version!!
 
 <code style="color : blue">**Por favor use el link de abajo para descargar el manual de PedalGaurd.**</code>
 
-[PedalGuard_Manual.pdf](https://github.com/daalmart/pedalGuard/blob/main/PedalGuard_Manual.pdf)
+[PedalGuard_Manual.pdf](https://github.com/user-attachments/files/25217295/PedalGuard_Manual.pdf)
+
